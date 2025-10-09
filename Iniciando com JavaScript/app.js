@@ -1,6 +1,6 @@
 alert('Boas vindas ao jogo do Número Secreto');
 let numeroMaximo = 100;
-let numeroSecreto = parseInt(Math.random () * numeroMaximo + 1);
+let numeroSecreto = parseInt(Math.random() * numeroMaximo + 1);
 let chute;
 console.log (numeroSecreto);
 let tentativas = 1;
@@ -31,6 +31,7 @@ alert(`Isso ai! Você descobriu o número secreto ${numeroSecreto} com ${tentati
 //} else {
 //    alert(`Isso ai! Você descobriu o número secreto ${numeroSecreto} com ${tentativas} tentativa.`);
 //}
+
 
 
 
