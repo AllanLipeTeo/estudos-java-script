@@ -7,7 +7,7 @@ let tentativas = 1;
 
 //Enquanto o chute não for igual ao número secreto
 while (numeroSecreto != chute) {
-    chute = prompt(`Tente advinhar o número entre 1 e ${numeroMaximo}`);
+    chute = prompt(`Tente acertar o número entre 1 e ${numeroMaximo}`);
 
     // Se o chute for igual ao número secreto
     if (numeroSecreto == chute) {
@@ -31,5 +31,6 @@ alert(`Isso ai! Você descobriu o número secreto ${numeroSecreto} com ${tentati
 //} else {
 //    alert(`Isso ai! Você descobriu o número secreto ${numeroSecreto} com ${tentativas} tentativa.`);
 //}
+
 
 
